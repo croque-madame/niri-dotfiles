@@ -1,0 +1,20 @@
+schema_version = 1
+
+[browser]
+always_show_full_path = true
+background_opacity = 0.4
+filename_truncation = "end"
+grid_icon_size = 64
+show_accessed_column = false
+show_created_column = false
+show_group_column = false
+show_hidden = false
+show_items_column = false
+show_location_column = false
+show_modified_column = true
+show_owner_column = true
+show_permissions_column = false
+show_preview = true
+show_size_column = true
+show_type_column = true
+view_mode = "list"

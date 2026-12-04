@@ -95,6 +95,7 @@ window-rule {
     match app-id="Spotify"
     match app-id="zen"
     match app-id="zathura"
+    match app-id="luciole"
     background-effect {
         blur true
     }
