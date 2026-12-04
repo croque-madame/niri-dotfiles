@@ -55,7 +55,6 @@
 /vesktop
 /vlc
 /xarchiver
-/xdg-desktop-portal
 /xfce4
 /xsettingsd
 /zmk
@@ -73,3 +72,5 @@
 /dconf
 /kdeconnect
 /torbrowser
+/luciole/colors.toml
+/xdg-desktop-portal/portals.conf

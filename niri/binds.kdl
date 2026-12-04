@@ -9,7 +9,7 @@ binds {
     CTRL+SHIFT+ESCAPE                   hotkey-overlay-title="btop" { spawn "kitty" "-e" "btop"; }
     MOD+B                               hotkey-overlay-title="Zen" { spawn "zen-browser"; }
     MOD+E                               hotkey-overlay-title="Yazi" { spawn "kitty" "-e" "yazi"; }
-    MOD+ALT+E                           hotkey-overlay-title="Nautilus" { spawn "nautilus" "--new-window"; }
+    MOD+ALT+E                           hotkey-overlay-title="Luciole" { spawn "luciole"; }
     MOD+S                               hotkey-overlay-title="Spotify" { spawn "spicetify" "-s" "watch";}
     MOD+M                               hotkey-overlay-title="Music" { spawn "kitty" "--app-id" "rmpc" "-e" "rmpc"; }
     MOD+O                               hotkey-overlay-title="Obsidian" { spawn "obsidian"; }
