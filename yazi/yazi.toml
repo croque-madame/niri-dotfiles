@@ -3,7 +3,7 @@ linemode = "none"
 show_hidden = true
 
 [opener]
-play = [{ run = "mpv %s", orhpan = true }, { run = "vlc %S", orhpan = true }]
+play = [{ run = "mpv %s", orphan = true }, { run = "vlc %S", orphan = true }]
 txt_edit = [
     { run = "nvim %s", desc = "nvim", block = true },
     { run = "vim %s", desc = "vim", block = true },
