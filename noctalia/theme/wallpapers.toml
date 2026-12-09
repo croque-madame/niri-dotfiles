@@ -54,6 +54,18 @@ path = "~/.config/Wallpapers/mewmew.gif"
 theme_mode = "dark"
 
 [[wallpaper.favorite]]
+community_palette = "Shinonome"
+palette_source = "community"
+path = "~/.config/Wallpapers/the-star.webp"
+theme_mode = "dark"
+
+[[wallpaper.favorite]]
+community_palette = "Kanagawa Paper"
+palette_source = "community"
+path = "~/.config/Wallpapers/the-star-light.jpg"
+theme_mode = "light"
+
+[[wallpaper.favorite]]
 community_palette = "Kanagawa Kasumi"
 palette_source = "community"
 path = "~/.config/Wallpapers/traffic-rain.gif"
