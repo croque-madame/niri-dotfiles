@@ -6,3 +6,6 @@ scroll_left = "media previous"
 scroll_right = "media next"
 scroll_up = "media previous"
 middle = "media next-player"
+
+[widget.date.actions]
+right = "exec $TERMINAL -e calinator"
