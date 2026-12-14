@@ -12,7 +12,7 @@
                 direction: Horizontal,
                 panes: [
                     (
-                        size: "80%",
+                        size: "100%",
                         pane: Split(
                             direction: Vertical,
                             panes: [
@@ -31,7 +31,7 @@
                             ],
                         ),
                     ),
-                    (size: "45", pane: Component("queue_sidebar")),
+                    (size: "35", pane: Component("queue_sidebar")),
                 ],
             ),
         ),
@@ -42,7 +42,7 @@
                 direction: Horizontal,
                 panes: [
                     (
-                        size: "80%",
+                        size: "100%",
                         pane: Split(
                             direction: Vertical,
                             panes: [
@@ -61,7 +61,7 @@
                             ],
                         ),
                     ),
-                    (size: "45", pane: Component("queue_sidebar")),
+                    (size: "35", pane: Component("queue_sidebar")),
                 ],
             ),
         ),
@@ -72,7 +72,7 @@
                 direction: Horizontal,
                 panes: [
                     (
-                        size: "80%",
+                        size: "100%",
                         pane: Split(
                             direction: Vertical,
                             panes: [
@@ -91,7 +91,7 @@
                             ],
                         ),
                     ),
-                    (size: "45", pane: Component("queue_sidebar")),
+                    (size: "35", pane: Component("queue_sidebar")),
                 ],
             ),
         ),
@@ -102,7 +102,7 @@
                 direction: Horizontal,
                 panes: [
                     (
-                        size: "80%",
+                        size: "100%",
                         pane: Split(
                             direction: Vertical,
                             panes: [
@@ -121,7 +121,7 @@
                             ],
                         ),
                     ),
-                    (size: "45", pane: Component("queue_sidebar")),
+                    (size: "35", pane: Component("queue_sidebar")),
                 ],
             ),
         ),
@@ -132,7 +132,7 @@
                 direction: Horizontal,
                 panes: [
                     (
-                        size: "80%",
+                        size: "100%",
                         pane: Split(
                             direction: Vertical,
                             panes: [
@@ -151,7 +151,7 @@
                             ],
                         ),
                     ),
-                    (size: "45", pane: Component("queue_sidebar")),
+                    (size: "35", pane: Component("queue_sidebar")),
                 ],
             ),
         ),
@@ -162,7 +162,7 @@
                 direction: Horizontal,
                 panes: [
                     (
-                        size: "80%",
+                        size: "100%",
                         pane: Split(
                             direction: Horizontal,
                             panes: [
@@ -184,7 +184,7 @@
                             ],
                         ),
                     ),
-                    (size: "45", pane: Component("queue_sidebar")),
+                    (size: "35", pane: Component("queue_sidebar")),
                 ],
             ),
         ),
