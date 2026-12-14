@@ -13,7 +13,7 @@ binds {
     MOD+S                               hotkey-overlay-title="Spotify" { spawn "spicetify" "-s" "watch";}
     MOD+M                               hotkey-overlay-title="Music" { spawn "kitty" "--app-id" "rmpc" "-e" "rmpc"; }
     MOD+O                               hotkey-overlay-title="Obsidian" { spawn "obsidian"; }
-    MOD+G                               hotkey-overlay-title="Steam" { spawn "steam"; }
+    MOD+G                               hotkey-overlay-title="Steam" { spawn "QT_QPA_PLATFORM=xcb steam -pipewire -vrlinkforceenable"; }
     Mod+SHIFT+C                               hotkey-overlay-title="Calinator"{ spawn "kitty" "--class" "calinator" "-e" "calinator"; }
     MOD+D                               hotkey-overlay-title="Discord" { spawn "vesktop"; }
     MOD+R                               {switch-preset-column-width;}
