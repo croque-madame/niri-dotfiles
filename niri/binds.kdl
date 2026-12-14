@@ -1,7 +1,7 @@
 binds {
 
     // Shortcuts Panel
-    MOD+SHIFT+ESCAPE                    hotkey-overlay-title=null { show-hotkey-overlay; }
+    MOD+SLASH                   hotkey-overlay-title=null { show-hotkey-overlay; }
 
     // Application Shortcuts
     MOD+RETURN                          hotkey-overlay-title="Terminal" { spawn "kitty"; }
