@@ -3,6 +3,7 @@ binds {
     Mod+A       hotkey-overlay-title="Launcher" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
     Mod+V       hotkey-overlay-title="Clipboard History" { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
     Mod+N       hotkey-overlay-title="Notifications"{ spawn "noctalia" "msg" "panel-toggle" "control-center" "notifications"; }
+    Mod+C       hotkey-overlay-title="Calendar"{ spawn "noctalia" "msg" "panel-toggle" "control-center" "calendar"; }
 
     Mod+U       hotkey-overlay-title="Control Center"{ spawn "noctalia" "msg" "panel-toggle" "control-center"; }
     Mod+W       hotkey-overlay-title="Control Center"{ spawn "noctalia" "msg" "panel-toggle" "wallpaper"; }

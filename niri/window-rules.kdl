@@ -13,6 +13,7 @@ window-rule {
     match app-id=r#"code"#
     match app-id=r#"Obsidian$"#
     match app-id="nvim"
+    match app-id="calinator"
     match app-id="firefox"
     match app-id="zen"
     open-maximized true
