@@ -14,6 +14,7 @@ binds {
     MOD+M                               hotkey-overlay-title="Music" { spawn "kitty" "--app-id" "rmpc" "-e" "rmpc"; }
     MOD+O                               hotkey-overlay-title="Obsidian" { spawn "obsidian"; }
     MOD+G                               hotkey-overlay-title="Steam" { spawn "steam"; }
+    Mod+SHIFT+C                               hotkey-overlay-title="Calinator"{ spawn "kitty" "--class" "calinator" "-e" "calinator"; }
     MOD+D                               hotkey-overlay-title="Discord" { spawn "vesktop"; }
     MOD+R                               {switch-preset-column-width;}
     MOD+SHIFT+R                         {switch-preset-window-height;}
