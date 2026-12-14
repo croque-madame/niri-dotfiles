@@ -9,6 +9,13 @@ return {
         },
         picker = {
             sources = {
+                projects = {
+                    -- directories to always list
+                    projects = {},
+                    -- parent folders to scan for projects
+                    dev = { "~/Projects", "~/projects", "~/Code", "~/code" },
+                    max_depth = 3,
+                },
                 explorer = {
                     win = {
                         list = {
