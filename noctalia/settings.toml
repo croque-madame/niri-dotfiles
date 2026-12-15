@@ -49,11 +49,14 @@ validate = ["Return"]
 auto_locate = true
 
 [notification]
-background_opacity = 0.39999999105930328
+background_opacity = 0.4
 
 [osd]
-background_opacity = 0.39999999105930328
+background_opacity = 0.4
 position = "top_right"
+[osd.kinds]
+media = false
+keyboard_backlight = false
 
 [shell]
 corner_radius_scale = 1.0
@@ -87,7 +90,7 @@ wallpaper_show_names = false
 size = 12
 
 [shell.shadow]
-alpha = 0.34999999217689037
+alpha = 0.35
 
 [system.monitor]
 enabled = false
