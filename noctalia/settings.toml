@@ -16,9 +16,6 @@ enable_overdrive = true
 [control_center]
 sidebar_section = "none"
 
-[hooks]
-wallpaper_changed = "awww img $NOCTALIA_WALLPAPER_PATH --transition-fps=60 --transition-duration 1.2 --transition-type any"
-
 [idle]
 behavior_order = ["lock", "screen-off", "lock-and-suspend"]
 

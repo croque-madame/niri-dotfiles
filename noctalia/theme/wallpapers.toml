@@ -1,3 +1,5 @@
+[hooks]
+wallpaper_changed = "awww img $NOCTALIA_WALLPAPER_PATH --transition-fps=60 --transition-duration 1.2 --transition-type any"
 
 [wallpaper]
 transition = ["disc"]
