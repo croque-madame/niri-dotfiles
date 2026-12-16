@@ -1,12 +1,15 @@
-prefer-no-csd //client side decorations off
-
+prefer-no-csd
+//client side decorations off
 blur {
-    passes 4   // more passes = stronger blur (default: 3)
-    offset 3.5     // sample distance per pass (default: 3.0)
-    noise 0.01      // grain overlay (default: 0.02)
-    saturation 1.6  // color saturation boost (default: 1.5)
+    passes 4
+    // more passes = stronger blur (default: 3)
+    offset 3.5
+    // sample distance per pass (default: 3.0)
+    noise 0.01
+    // grain overlay (default: 0.02)
+    saturation 1.6
+    // color saturation boost (default: 1.5)
 }
-
 // Global window appearance
 window-rule {
     geometry-corner-radius 4
@@ -14,13 +17,11 @@ window-rule {
     opacity 1.0
     draw-border-with-background false
 }
-
 layout {
     gaps 6
     center-focused-column "never"
     background-color "transparent"
     always-center-single-column
-
     preset-column-widths {
         proportion 0.33333
         proportion 0.5
@@ -30,17 +31,13 @@ layout {
         proportion 0.5
         proportion 1.0
     }
-
     focus-ring {
         width 1
     }
-
     insert-hint {
         off
     }
-
 }
-
 // layer rules
 layer-rule {
     match namespace="^quickshell$"
@@ -54,7 +51,6 @@ layer-rule {
 layer-rule {
     match layer="top"
     match layer="overlay"
-
     background-effect {
         xray false
     }
@@ -65,18 +61,15 @@ layer-rule {
         xray false
     }
 }
-
 hotkey-overlay {
     skip-at-startup
     hide-not-bound
 }
-
 overview {
     workspace-shadow {
         off
     }
 }
-
 animations {
     workspace-switch {
         spring damping-ratio=0.85 stiffness=850 epsilon=0.0001

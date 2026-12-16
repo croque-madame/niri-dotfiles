@@ -2,7 +2,6 @@
 environment {
     EDITOR "nvim"
     TERMINAL "kitty"
-
     XDG_CURRENT_DESKTOP "niri"
     QT_QPA_PLATFORM "wayland"
     ELECTRON_OZONE_PLATFORM_HINT "auto"
@@ -10,28 +9,21 @@ environment {
     QT_QPA_PLATFORMTHEME_QT6 "qt6ct"
     ELECTRON_OZONE_PLATFORM_HINT "auto"
     XDG_SESSION_TYPE "wayland"
-
     // Wayland Platform Settings
     QT_QPA_PLATFORM "wayland"
     QT_DEBUG_PLUGINS "1"
     QT_WAYLAND_DISABLE_WINDOWDECORATION "1"
     QT_AUTO_SCREEN_SCALE_FACTOR "1"
-
     // Java Applications
     _JAVA_AWT_WM_NONREPARENTING "1"
-
     // SDL Applications
     SDL_VIDEODRIVER "wayland"
-
     // CLUTTER Applications
     CLUTTER_BACKEND "wayland"
-
     // Performance
     VDPAU_DRIVER "va_gl"
     LIBVA_DRIVER_NAME "iHD"
 }
-
 debug {
-      honor-xdg-activation-with-invalid-serial
+    honor-xdg-activation-with-invalid-serial
 }
-

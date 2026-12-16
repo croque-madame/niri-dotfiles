@@ -20,11 +20,11 @@ input {
     disable-power-key-handling
     focus-follows-mouse max-scroll-amount="30%"
 }
-
 switch-events {
-    lid-close                           {spawn "systemctl" "suspend-then-hibernate";}
+    lid-close {
+        spawn "systemctl" "suspend-then-hibernate"
+    }
 }
-
 gestures {
     dnd-edge-view-scroll {
         delay-ms 150
@@ -40,8 +40,6 @@ gestures {
         off
     }
 }
-
 clipboard {
     disable-primary
 }
-
