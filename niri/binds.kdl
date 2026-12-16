@@ -104,6 +104,9 @@ binds {
     // Move windows to different workspaces - using wheel matches K/J pattern
     MOD+SHIFT+WHEELSCROLLDOWN           cooldown-ms=100 { move-column-to-workspace-down; }
     MOD+SHIFT+WHEELSCROLLUP             cooldown-ms=100 { move-column-to-workspace-up; }
+    MOD+CTRL+WHEELSCROLLDOWN            cooldown-ms=300 { focus-monitor-down; }
+    MOD+CTRL+WHEELSCROLLUP              cooldown-ms=300 { focus-monitor-up; }
+
 
     // Column navigation with mouse
     MOD+WHEELSCROLLRIGHT                { focus-column-right; }
@@ -144,10 +147,6 @@ binds {
     MOD+CTRL+C                          { center-visible-columns; }
     MOD+SHIFT+BRACKETLEFT               { set-window-height "-10%"; }
     MOD+SHIFT+BRACKETRIGHT              { set-window-height "+10%"; }
-
-    // Window resizing with mouse
-    MOD+CTRL+WHEELSCROLLDOWN            { set-window-height "-5%"; }
-    MOD+CTRL+WHEELSCROLLUP              { set-window-height "+5%"; }
 
     // Window Modes
     MOD+T                               hotkey-overlay-title="Toggle Floating"{ toggle-window-floating; }
