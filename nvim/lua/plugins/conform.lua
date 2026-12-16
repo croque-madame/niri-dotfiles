@@ -11,6 +11,12 @@ return {
             htmldjango = { "djlint" },
             css = { "prettier" },
             python = { "black" },
+            kdl = { "kdlfmt" },
+        },
+        formatters = {
+            kdlfmt = {
+                append_args = { "--kdl-version", "v1" },
+            },
         },
     },
 }
