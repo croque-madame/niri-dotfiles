@@ -25,5 +25,5 @@ environment {
     LIBVA_DRIVER_NAME "iHD"
 }
 debug {
-    honor-xdg-activation-with-invalid-serial
+    // honor-xdg-activation-with-invalid-serial
 }
