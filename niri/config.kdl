@@ -7,11 +7,11 @@ include "layer-rules.kdl"
 include "window-rules.kdl"
 include "env-vars.kdl"
 // Not stored on git, device specific settings
-include "per-device/locale.kdl"
-include "per-device/named-workspaces.kdl"
-include "per-device/outputs.kdl"
+include optional=true "per-device/locale.kdl"
+include optional=true "per-device/named-workspaces.kdl"
+include optional=true "per-device/outputs.kdl"
 // Noctalia includes
-include "noctalia/binds.kdl"
-include "noctalia.kdl"
+include optional=true "noctalia/binds.kdl"
+include optional=true "noctalia.kdl"
 // General Settings
 screenshot-path "~/Pictures/Screenshots/%Y-%m-%d %H-%M-%S.png"
