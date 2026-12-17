@@ -12,7 +12,7 @@ binds {
         spawn "noctalia" "msg" "panel-toggle" "control-center" "calendar"
     }
     Mod+U hotkey-overlay-title="Control Center" {
-        spawn "noctalia" "msg" "panel-toggle" "control-center"
+        spawn "noctalia" "msg" "panel-toggle" "control-center" "home"
     }
     Mod+W hotkey-overlay-title="Control Center" {
         spawn "noctalia" "msg" "panel-toggle" "wallpaper"
