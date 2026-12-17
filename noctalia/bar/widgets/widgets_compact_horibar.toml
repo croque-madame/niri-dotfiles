@@ -1,4 +1,4 @@
-## material design style rounded widgets
+
 [widget.active_window]
 display = "icon_only"
 
@@ -24,10 +24,17 @@ vertical_format = "{:%H\\n%M\\n-\\n%d\\n%m}"
 capsule_padding = 12
 
 [widget.media]
-max_length = 420
-title_scroll = "always"
+title_scroll = "when_playing"
 hide_when_no_media = true
 capsule = true
+max_length = 400
+scroll_repeat = "steps"
+[widget.media.actions]
+scroll_down = "media volume-down"
+scroll_up = "media volume-up"
+scroll_right = "media next"
+scroll_left = "media previous"
+middle = "media next-player"
 
 [widget.network]
 show_label = false
@@ -78,3 +85,6 @@ visualization = "none"
 display_mode = "graphic"
 scale = 0.6
 show_label = false
+
+[widget.date.actions]
+right = "exec $TERMINAL -e calinator"

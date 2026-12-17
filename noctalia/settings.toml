@@ -90,7 +90,7 @@ size = 12
 alpha = 0.35
 
 [system.monitor]
-enabled = false
+enabled = true
 
 [brightness]
 enable_ddcutil = true

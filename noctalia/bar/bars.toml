@@ -3,7 +3,6 @@ files = [
     "sidebar.toml",
     "horizontal_bar.toml",
     "workspaces-sidebar.toml",
-    "widgets/round.toml",
+    "widgets/widgets_compact_horibar.toml",
     "compact_horizontal.toml",
-    "widgets/actions.toml",
 ]
