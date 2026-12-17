@@ -3,6 +3,7 @@ include "input.kdl"
 include "binds.kdl"
 include "layout.kdl"
 include "appearance.kdl"
+include "layer-rules.kdl"
 include "window-rules.kdl"
 include "env-vars.kdl"
 // Not stored on git, device specific settings
