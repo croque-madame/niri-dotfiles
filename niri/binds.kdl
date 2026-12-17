@@ -34,7 +34,7 @@ binds {
     MOD+G hotkey-overlay-title="Steam" {
         spawn "QT_QPA_PLATFORM=xcb steam -pipewire -vrlinkforceenable"
     }
-    Mod+SHIFT+C hotkey-overlay-title="Calinator" {
+    Mod+SHIFT+X hotkey-overlay-title="Calinator" {
         spawn "kitty" "--class" "calinator" "-e" "calinator"
     }
     MOD+D hotkey-overlay-title="Discord" {
