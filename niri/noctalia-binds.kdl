@@ -8,7 +8,7 @@ binds {
     Mod+N hotkey-overlay-title="Notifications" {
         spawn "noctalia" "msg" "panel-toggle" "control-center" "notifications"
     }
-    Mod+C hotkey-overlay-title="Calendar" {
+    Mod+X hotkey-overlay-title="Calendar" {
         spawn "noctalia" "msg" "panel-toggle" "control-center" "calendar"
     }
     Mod+U hotkey-overlay-title="Control Center" {
