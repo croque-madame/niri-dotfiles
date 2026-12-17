@@ -1,5 +1,5 @@
 [bar.compact_horibar]
-enabled = true
+enabled = false
 layer = "auto"
 thickness = 28
 background_opacity = 0.4

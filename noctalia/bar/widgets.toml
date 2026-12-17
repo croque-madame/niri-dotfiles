@@ -1,4 +1,3 @@
-## material design style rounded widgets
 [widget.active_window]
 display = "icon_only"
 
@@ -24,10 +23,17 @@ vertical_format = "{:%H\\n%M\\n-\\n%d\\n%m}"
 capsule_padding = 12
 
 [widget.media]
-max_length = 420
-title_scroll = "always"
+title_scroll = "when_playing"
 hide_when_no_media = true
 capsule = true
+max_length = 600
+scroll_repeat = "steps"
+[widget.media.actions]
+scroll_down = "media volume-down"
+scroll_up = "media volume-up"
+scroll_right = "media next"
+scroll_left = "media previous"
+middle = "media next-player"
 
 [widget.network]
 show_label = false
@@ -62,19 +68,56 @@ capsule_foreground = "on_primary"
 show_condition = false
 
 [widget.workspaces]
+max_label_chars = 3
 label_source = "name"
-occupied_color = "secondary"
+occupied_color = "tertiary"
+empty_color = "outline_variant"
 show_labels = true
 style = "minimal"
+separator = "|"
 
 [widget.cpu]
+custom_label = "CPU"
+label_show_units = true
+show_glyph = false
+label_min_width = 7
+visualization = "none"
+
+[widget.sysmon]
+custom_label = "GPU"
+show_glyph = false
+stat = "gpu_usage"
 visualization = "none"
 
 [widget.ram]
+custom_label = "RAM"
+label_show_units = true
+show_glyph = false
+label_min_width = 7
 stat = "ram_pct"
+visualization = "none"
+
+[widget.temp]
+custom_label = ""
+label_show_units = true
+show_glyph = false
+label_min_width = 4
+visualization = "none"
+
+[widget.network_rx]
+label_min_width = 5
+network_speed_compact = true
+visualization = "none"
+
+[widget.network_tx]
+label_min_width = 5
+network_speed_compact = true
 visualization = "none"
 
 [widget.battery]
 display_mode = "graphic"
 scale = 0.6
 show_label = false
+
+[widget.date.actions]
+right = "exec $TERMINAL -e calinator"

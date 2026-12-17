@@ -1,43 +1,62 @@
 [bar.horibar]
-enabled = false
-thickness = 28
-background_opacity = 0.4
-capsule_fill = "on_primary"
-capsule_opacity = 0.4
-capsule_radius = 12
-start = ["audio_visualizer", "media"]
-center = ["workspaces", "spacer_20px", "clock", "spacer_20px", "weather"]
-end = ["tray", "group:infos", "group:benchmark"]
-font_weight = 400
 margin_edge = 0
-margin_ends = 0
+margin_ends = "0%"
+enabled = true
+thickness = 24
+compositor_blur = true
+background_opacity = 0.6
+capsule_fill = "on_primary"
+capsule_opacity = 0.0
+capsule_radius = 12
+start = ["group:datetime", "group:wm"]
+center = ["media"]
+end = ["group:sysmon", "tray", "notifications", "group:infos"]
+font_weight = 400
 panel_overlap = 0
-radius = 12
+radius = 0
 scale = 0.9
 position = "top"
 smart_auto_hide = false
 reserve_space = true
-radius_top_left = 0
-radius_top_right = 0
 
 [[bar.horibar.capsule_group]]
 border = "on_primary"
 fill = "primary"
 foreground = "on_primary"
 id = "infos"
-members = ["notifications", "network", "bluetooth", "volume", "battery"]
+members = ["network", "bluetooth", "volume", "battery"]
 opacity = 1.0
-padding = 5.0
-radius = 12.0
 
 [[bar.horibar.capsule_group]]
 foreground = "on_surface"
-id = "benchmark"
-members = ["cpu", "ram"]
+id = "sysmon"
+members = [
+    "leftbracket",
+    "cpu",
+    "temp",
+    "fslash",
+    "sysmon",
+    "fslash",
+    "ram",
+    "fslash",
+    "network_rx",
+    "network_tx",
+    "rightbracket",
+]
 opacity = 0
-padding = 5.0
-radius = 12.0
 
+[[bar.horibar.capsule_group]]
+foreground = "on_surface"
+id = "datetime"
+members = ["clock", "date"]
+opacity = 0
+
+[[bar.horibar.capsule_group]]
+foreground = "on_surface"
+id = "wm"
+members = ["leftbracket", "workspaces", "rightbracket"]
+widget_spacing = 4
+opacity = 0
 
 [bar.horibar.dead_zone.actions]
 left = "panel-toggle control-center home"

@@ -72,8 +72,8 @@ layout = "simple"
 [shell.panel]
 borders = false
 launcher_placement = "attached"
-wallpaper_placement = "floating"
-wallpaper_position = "center"
+wallpaper_placement = "attached"
+wallpaper_position = "follow_bar"
 polkit_placement = "attached"
 open_near_click_control_center = true
 open_near_click_launcher = true
@@ -90,7 +90,7 @@ size = 12
 alpha = 0.35
 
 [system.monitor]
-enabled = false
+enabled = true
 
 [brightness]
 enable_ddcutil = true
