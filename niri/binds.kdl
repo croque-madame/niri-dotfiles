@@ -32,7 +32,7 @@ binds {
         spawn "obsidian"
     }
     MOD+G hotkey-overlay-title="Steam" {
-        spawn "QT_QPA_PLATFORM=xcb steam -pipewire -vrlinkforceenable"
+        spawn-sh "QT_QPA_PLATFORM=xcb steam -pipewire -vrlinkforceenable"
     }
     Mod+SHIFT+X hotkey-overlay-title="Calinator" {
         spawn "kitty" "--class" "calinator" "-e" "calinator"
