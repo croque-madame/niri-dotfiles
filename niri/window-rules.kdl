@@ -90,3 +90,13 @@ window-rule {
         blur true
     }
 }
+// specify windows to not xray blur
+// anything which is transparent and floats above other stuff
+window-rule {
+    match app-id="luciole-chooser$"
+    background-effect {
+        blur true
+        xray false
+    }
+}
+
