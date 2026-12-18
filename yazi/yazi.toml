@@ -9,6 +9,10 @@ txt_edit = [
     { run = "vim %s", desc = "vim", block = true },
 ]
 img_view = [
+    { run = "zen-browser %S", desc = "Zen Browser", orphan = true },
+    { run = "firefox %S", desc = "Firefox", orphan = true },
+]
+pdf_view = [
     { run = "zathura %s", desc = "Zathura", orphan = true },
     { run = "zen-browser %S", desc = "Zen Browser", orphan = true },
     { run = "firefox %S", desc = "Firefox", orphan = true },
@@ -32,7 +36,7 @@ prepend_rules = [
         "img_view",
         "img_edit",
     ] },
-    { mime = "application/pdf", use = "img_view" },
+    { mime = "application/pdf", use = "pdf_view" },
     { mime = "application/microsoft.*", use = "wine_run" },
     { mime = "{folder/*,inode/directory}", use = [
         "xdg-open",
