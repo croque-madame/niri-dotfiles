@@ -51,7 +51,7 @@
 4. Install pacman packages
 
    ```
-   sudo pacman -S niri noctalia xwayland-satellite ly pipewire pipewire-pulse wireplumber networkmanager bluez bluez-utils xdg-desktop-portal-gnome nautilus file-roller yazi kitty zen-browser neovim git zsh-theme-powerlevel10k zathura awww
+   sudo pacman -S niri noctalia xwayland-satellite ly pipewire pipewire-pulse wireplumber networkmanager bluez bluez-utils xdg-desktop-portal-gnome luciole yazi kitty zen-browser neovim git zathura zathura-pdf-poppler awww mpd mpd-mpris mpv
    ```
 
    > noctalia supports wallpapers without the need for a dedicated wallpaper daemon, but this uses awww because it supports gifs
@@ -68,7 +68,7 @@
 6. Install AUR packages with paru
 
    ```
-   paru -S maplemono-ttf spotify spicetify-cli awww-bin
+   paru -S maplemono-ttf spotify spicetify-cli zsh-theme-powerlevel10k
    ```
 
 7. Enable services
