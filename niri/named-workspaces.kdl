@@ -1,0 +1,9 @@
+workspace "Audio"
+window-rule {
+    match app-id="Spotify"
+    match app-id="vesktop"
+    match app-id="rmpc"
+    open-on-workspace ""
+    open-focused true
+}
+
