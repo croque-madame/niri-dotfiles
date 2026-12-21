@@ -47,6 +47,7 @@ alias grm='git rm'
 alias gl='git log --oneline'
 alias gL='git log'
 alias g='git'
+alias lg='lazygit'
 
 ## pacman aliases
 alias pm='pacman'
