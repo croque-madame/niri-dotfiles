@@ -106,11 +106,13 @@ visualization = "none"
 
 [widget.network_rx]
 label_min_width = 5
+highlight_color = "secondary"
 network_speed_compact = true
 visualization = "none"
 
 [widget.network_tx]
 label_min_width = 5
+highlight_color = "secondary"
 network_speed_compact = true
 visualization = "none"
 
