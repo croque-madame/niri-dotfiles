@@ -8,4 +8,6 @@ prepend_dirs = [
     { name = "Projects", text = "" },
     { name = ".steam", text = "" },
     { name = "Unity", text = "" },
+    { name = "OBS", text = "󰄄" },
+    { name = "obs", text = "󰄄" },
 ]
