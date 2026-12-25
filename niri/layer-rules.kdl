@@ -1,6 +1,7 @@
 // layer rules
 layer-rule {
     match namespace="^quickshell$"
+    match namespace="^noctalia-wallpaper"
     match namespace="^awww-daemon$"
     place-within-backdrop true
 }
