@@ -4,6 +4,7 @@ light = "noctalia"
 
 [icon]
 prepend_dirs = [
+{name = "Pictures", text = "󰄀"},
     { name = "TV", text = "" },
     { name = "Projects", text = "" },
     { name = ".steam", text = "" },
