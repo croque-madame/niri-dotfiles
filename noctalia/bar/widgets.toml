@@ -123,3 +123,15 @@ show_label = false
 
 [widget.date.actions]
 right = "exec $TERMINAL -e calinator"
+
+[widget.fslash]
+text = "/"
+type = "text"
+
+[widget.leftbracket]
+text = "["
+type = "text"
+
+[widget.rightbracket]
+text = "]"
+type = "text"
