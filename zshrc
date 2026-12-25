@@ -46,6 +46,7 @@ alias gS='git switch'
 alias grm='git rm'
 alias gl='git log --oneline'
 alias gL='git log'
+alias gce='git config edit'
 alias g='git'
 alias lg='lazygit'
 
