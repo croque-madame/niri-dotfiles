@@ -1,6 +1,6 @@
 binds {
-    Mod+A hotkey-overlay-title="Launcher" {
-        spawn "noctalia" "msg" "panel-toggle" "launcher"
+    Super {
+        release hotkey-overlay-title="Launcher" { spawn "noctalia" "msg" "panel-toggle" "launcher";  }
     }
     Mod+V hotkey-overlay-title="Clipboard History" {
         spawn "noctalia" "msg" "panel-toggle" "clipboard"
