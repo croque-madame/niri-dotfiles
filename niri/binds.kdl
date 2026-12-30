@@ -141,7 +141,7 @@ binds {
         move-workspace-up
     }
     MOD+ALT+RIGHT {
-        move-column-to-monitor-previous
+        move-workspace-to-monitor-previous
     }
     MOD+ALT+H {
         move-workspace-to-monitor-next
@@ -153,7 +153,7 @@ binds {
         move-workspace-up
     }
     MOD+ALT+L {
-        move-column-to-monitor-previous
+        move-workspace-to-monitor-previous
     }
     // Move to workspace edges
     MOD+SHIFT+HOME {
