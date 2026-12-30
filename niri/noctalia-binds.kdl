@@ -20,7 +20,7 @@ binds {
     Mod+CTRL+Q hotkey-overlay-title="Session Options" {
         spawn "noctalia" "msg" "panel-toggle" "session"
     }
-    MOD+XF86PowerOff hotkey-overlay-title=null {
+    MOD+PowerOff hotkey-overlay-title=null {
         spawn "noctalia" "msg" "panel-toggle" "session"
     }
     Mod+SHIFT+Q hotkey-overlay-title="Lock" {
@@ -36,41 +36,41 @@ binds {
         spawn "noctalia" "msg" "bar-show"
     }
     // Power
-    XF86PowerOff allow-when-locked=true {
+    PowerOff allow-when-locked=true {
         spawn "noctalia" "msg" "session" "lock-and-suspend"
     }
     // Audio & Brightness
-    XF86AudioRaiseVolume {
+    AudioRaiseVolume {
         spawn "noctalia" "msg" "volume-up"
     }
-    XF86AudioLowerVolume {
+    AudioLowerVolume {
         spawn "noctalia" "msg" "volume-down"
     }
-    XF86AudioMute {
+    AudioMute {
         spawn "noctalia" "msg" "volume-mute"
     }
-    XF86MonBrightnessUp {
+    MonBrightnessUp {
         spawn "noctalia" "msg" "brightness-up"
     }
-    XF86MonBrightnessDown {
+    MonBrightnessDown {
         spawn "noctalia" "msg" "brightness-down"
     }
-    SHIFT+XF86MonBrightnessUp {
+    SHIFT+MonBrightnessUp {
         spawn "brightnessctl" "-d" "asus_screenpad" "set" "10%+"
     }
-    SHIFT+XF86MonBrightnessDown {
+    SHIFT+MonBrightnessDown {
         spawn "brightnessctl" "-d" "asus_screenpad" "set" "10%-"
     }
-    XF86AudioNext allow-when-locked=true {
+    AudioNext allow-when-locked=true {
         spawn "noctalia" "msg" "media" "next"
     }
-    XF86AudioPrev allow-when-locked=true {
+    AudioPrev allow-when-locked=true {
         spawn "noctalia" "msg" "media" "previous"
     }
-    XF86AudioPause allow-when-locked=true {
+    AudioPause allow-when-locked=true {
         spawn "noctalia" "msg" "media" "toggle"
     }
-    XF86AudioPlay allow-when-locked=true {
+    AudioPlay allow-when-locked=true {
         spawn "noctalia" "msg" "media" "toggle"
     }
 }
