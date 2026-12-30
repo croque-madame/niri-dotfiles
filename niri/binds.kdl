@@ -47,35 +47,35 @@ binds {
         switch-preset-window-height
     }
     // Power key
-    XF86PowerOff allow-when-locked=true {
+    PowerOff allow-when-locked=true {
         spawn "systemctl" "suspend-then-hibernate"
     }
     // Media Keys
-    XF86AudioRaiseVolume allow-when-locked=true {
+    AudioRaiseVolume allow-when-locked=true {
         spawn "pactl" "set-sink-volume" "@DEFAULT_SINK@" "+5%"
     }
-    XF86AudioLowerVolume allow-when-locked=true {
+    AudioLowerVolume allow-when-locked=true {
         spawn "pactl" "set-sink-volume" "@DEFAULT_SINK@" "-5%"
     }
-    XF86AudioMute allow-when-locked=true {
+    AudioMute allow-when-locked=true {
         spawn "pactl" "set-sink-mute" "@DEFAULT_SINK@" "toggle"
     }
-    XF86AudioMicMute allow-when-locked=true {
+    AudioMicMute allow-when-locked=true {
         spawn "pactl-set-source-mute" "@DEFAULT_SOURCE@" "toggle"
     }
-    XF86AudioNext allow-when-locked=true {
+    AudioNext allow-when-locked=true {
         spawn "playerctl" "next"
     }
-    XF86AudioPause allow-when-locked=true {
+    AudioPause allow-when-locked=true {
         spawn "playerctl" "play-pause"
     }
-    XF86AudioPlay allow-when-locked=true {
+    AudioPlay allow-when-locked=true {
         spawn "playerctl" "play-pause"
     }
-    XF86AudioPrev allow-when-locked=true {
+    AudioPrev allow-when-locked=true {
         spawn "playerctl" "previous"
     }
-    XF86Launch1 allow-when-locked=true {
+    Launch1 allow-when-locked=true {
         spawn "bash" "/usr/local/bin/toggle-screenpad.sh"
     }
     // Window Management
