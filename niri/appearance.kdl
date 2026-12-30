@@ -37,6 +37,7 @@ layout {
     insert-hint {
         off
     }
+    fullscreen-backdrop-color "transparent"
 }
 hotkey-overlay {
     skip-at-startup
