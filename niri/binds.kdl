@@ -136,30 +136,43 @@ binds {
     MOD+SHIFT+L {
         move-column-right
     }
-    // Move workspaces within a monitor with MOD+ALT+JK/UpDown
+    // Move column to new workspace with MOD+ALT+JK/UpDown
     MOD+ALT+DOWN {
-        move-workspace-down
+        move-column-to-new-workspace-below
     }
     MOD+ALT+UP {
-        move-workspace-up
+        move-column-to-new-workspace-above
     }
     MOD+ALT+J {
-        move-workspace-down
+        move-column-to-new-workspace-below
     }
     MOD+ALT+K {
+        move-column-to-new-workspace-above
+    }
+    // Move workspaces within a monitor with MOD+ALT+SHIFT+JK/UpDown
+    MOD+ALT+SHIFT+DOWN {
+        move-workspace-down
+    }
+    MOD+ALT+SHIFT+UP {
         move-workspace-up
     }
-    // Move workspaces between monitors with MOD+ALT+HL/LeftRight
-    MOD+ALT+LEFT {
+    MOD+ALT+SHIFT+J {
+        move-workspace-down
+    }
+    MOD+ALT+SHIFT+K {
+        move-workspace-up
+    }
+    // Move workspaces between monitors with MOD+ALT+SHIFT+HL/LeftRight
+    MOD+ALT+SHIFT+LEFT {
         move-workspace-to-monitor-next
     }
-    MOD+ALT+RIGHT {
+    MOD+ALT+SHIFT+RIGHT {
         move-workspace-to-monitor-previous
     }
-    MOD+ALT+H {
+    MOD+ALT+SHIFT+H {
         move-workspace-to-monitor-next
     }
-    MOD+ALT+L {
+    MOD+ALT+SHIFT+L {
         move-workspace-to-monitor-previous
     }
     // Move column to workspace edges
