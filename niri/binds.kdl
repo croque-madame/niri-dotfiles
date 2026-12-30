@@ -3,7 +3,10 @@ binds {
     MOD+SLASH hotkey-overlay-title=null {
         show-hotkey-overlay
     }
-    // Application Shortcuts
+    // ----------------- Application Shortcuts -----------------
+    MOD+ESCAPE hotkey-overlay-title="Overview" repeat=false {
+        toggle-overview
+    }
     MOD+RETURN hotkey-overlay-title="Terminal" {
         spawn "kitty"
     }
@@ -40,12 +43,7 @@ binds {
     MOD+D hotkey-overlay-title="Discord" {
         spawn "vesktop"
     }
-    MOD+R {
-        switch-preset-column-width
-    }
-    MOD+SHIFT+R {
-        switch-preset-window-height
-    }
+    // ----------------- XF86 Media Keys -----------------
     // Power key
     PowerOff allow-when-locked=true {
         spawn "systemctl" "suspend-then-hibernate"
@@ -78,10 +76,11 @@ binds {
     Launch1 allow-when-locked=true {
         spawn "bash" "/usr/local/bin/toggle-screenpad.sh"
     }
-    // Window Management
+    // ----------------- Navigation Keys -----------------
     MOD+Q {
         close-window
     }
+    // Move between windows with MOD+HJKL/Arrows
     MOD+H {
         focus-column-left
     }
@@ -106,7 +105,7 @@ binds {
     MOD+RIGHT hotkey-overlay-title=null {
         focus-column-right
     }
-    // Move windows
+    // Move columns within a monitor with MOD+SHIFT+HJKL/Arrows
     MOD+SHIFT+LEFT hotkey-overlay-title="Move column" {
         move-column-left
     }
@@ -131,20 +130,12 @@ binds {
     MOD+SHIFT+L {
         move-column-right
     }
-    MOD+ALT+LEFT {
-        move-workspace-to-monitor-next
-    }
+    // Move workspaces within a monitor with MOD+ALT+JK/UpDown
     MOD+ALT+DOWN {
         move-workspace-down
     }
     MOD+ALT+UP {
         move-workspace-up
-    }
-    MOD+ALT+RIGHT {
-        move-workspace-to-monitor-previous
-    }
-    MOD+ALT+H {
-        move-workspace-to-monitor-next
     }
     MOD+ALT+J {
         move-workspace-down
@@ -152,10 +143,20 @@ binds {
     MOD+ALT+K {
         move-workspace-up
     }
+    // Move workspaces between monitors with MOD+ALT+HL/LeftRight
+    MOD+ALT+LEFT {
+        move-workspace-to-monitor-next
+    }
+    MOD+ALT+RIGHT {
+        move-workspace-to-monitor-previous
+    }
+    MOD+ALT+H {
+        move-workspace-to-monitor-next
+    }
     MOD+ALT+L {
         move-workspace-to-monitor-previous
     }
-    // Move to workspace edges
+    // Move column to workspace edges
     MOD+SHIFT+HOME {
         move-column-to-first
     }
@@ -193,7 +194,7 @@ binds {
     MOD+CTRL+J {
         focus-monitor-down
     }
-    // Move windows to different monitors
+    // Move windows between monitors with MOD+CTRL+SHIFT+HJKL/Arrows
     MOD+SHIFT+CTRL+LEFT {
         move-column-to-monitor-left
     }
@@ -218,55 +219,7 @@ binds {
     MOD+SHIFT+CTRL+J {
         move-column-to-monitor-down
     }
-    // Workspace Management
-    MOD+ESCAPE hotkey-overlay-title="Overview" repeat=false {
-        toggle-overview
-    }
-    MOD+WHEELSCROLLDOWN cooldown-ms=100 {
-        focus-workspace-down
-    }
-    MOD+WHEELSCROLLUP cooldown-ms=100 {
-        focus-workspace-up
-    }
-    // Move windows to different workspaces - using wheel matches K/J pattern
-    MOD+SHIFT+WHEELSCROLLDOWN cooldown-ms=100 {
-        move-column-to-workspace-down
-    }
-    MOD+SHIFT+WHEELSCROLLUP cooldown-ms=100 {
-        move-column-to-workspace-up
-    }
-    MOD+CTRL+WHEELSCROLLDOWN cooldown-ms=300 {
-        focus-monitor-down
-    }
-    MOD+CTRL+WHEELSCROLLUP cooldown-ms=300 {
-        focus-monitor-up
-    }
-    // Column navigation with mouse
-    MOD+WHEELSCROLLRIGHT {
-        focus-column-right
-    }
-    MOD+WHEELSCROLLLEFT {
-        focus-column-left
-    }
-    MOD+SHIFT+WHEELSCROLLRIGHT {
-        move-column-right
-    }
-    MOD+SHIFT+WHEELSCROLLLEFT {
-        move-column-left
-    }
-    MOD+CTRL+WHEELSCROLLRIGHT {
-        focus-monitor-right
-    }
-    MOD+CTRL+WHEELSCROLLLEFT {
-        focus-monitor-left
-    }
-    MOD+SHIFT+CTRL+WHEELSCROLLLEFT {
-        move-column-to-monitor-left
-    }
-    MOD+SHIFT+CTRL+WHEELSCROLLRIGHT {
-        move-column-to-monitor-right
-    }
-    // Numbered Workspaces
+    // Numbered workspace keys
     MOD+1 {
         focus-workspace 1
     }
@@ -325,7 +278,55 @@ binds {
     MOD+TAB {
         focus-workspace-previous
     }
-    // Layout Controls
+    // ----------------- Mouse Navigation -----------------
+    // Matches mod combos for keys (e.g. mod+shift to move columns about a single monitor)
+    // Change window
+    MOD+WHEELSCROLLRIGHT {
+        focus-column-right
+    }
+    MOD+WHEELSCROLLLEFT {
+        focus-column-left
+    }
+    MOD+WHEELSCROLLDOWN cooldown-ms=100 {
+        focus-workspace-down
+    }
+    MOD+WHEELSCROLLUP cooldown-ms=100 {
+        focus-workspace-up
+    }
+    // Move column
+    MOD+SHIFT+WHEELSCROLLRIGHT {
+        move-column-right
+    }
+    MOD+SHIFT+WHEELSCROLLLEFT {
+        move-column-left
+    }
+    MOD+SHIFT+WHEELSCROLLDOWN cooldown-ms=100 {
+        move-column-to-workspace-down
+    }
+    MOD+SHIFT+WHEELSCROLLUP cooldown-ms=100 {
+        move-column-to-workspace-up
+    }
+    // Change monitor focus
+    MOD+CTRL+WHEELSCROLLRIGHT {
+        focus-monitor-right
+    }
+    MOD+CTRL+WHEELSCROLLLEFT {
+        focus-monitor-left
+    }
+    MOD+CTRL+WHEELSCROLLDOWN cooldown-ms=300 {
+        focus-monitor-down
+    }
+    MOD+CTRL+WHEELSCROLLUP cooldown-ms=300 {
+        focus-monitor-up
+    }
+    // Move column between monitors
+    MOD+SHIFT+CTRL+WHEELSCROLLLEFT {
+        move-column-to-monitor-left
+    }
+    MOD+SHIFT+CTRL+WHEELSCROLLRIGHT {
+        move-column-to-monitor-right
+    }
+    // ----------------- Layout Controls -----------------
     MOD+C {
         center-column
     }
@@ -338,20 +339,25 @@ binds {
     MOD+SHIFT+BRACKETRIGHT {
         set-window-height "+10%"
     }
-    // Window Modes
+    MOD+R {
+        switch-preset-column-width
+    }
+    MOD+SHIFT+R {
+        switch-preset-window-height
+    }
+    // ----------------- Window Mode Toggles -----------------
     MOD+T hotkey-overlay-title="Toggle Floating" {
         toggle-window-floating
-    }
-    MOD+SHIFT+F {
-        fullscreen-window
     }
     MOD+F {
         maximize-column
     }
+    MOD+SHIFT+F {
+        fullscreen-window
+    }
     MOD+ALT+F {
         maximize-window-to-edges
     }
-    //MOD+P                             { toggle-column-tabbed-display; }
     // Utils
     MOD+SHIFT+S hotkey-overlay-title="Screenshot" {
         screenshot
