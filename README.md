@@ -51,7 +51,7 @@
 4. Install pacman packages
 
    ```
-   sudo pacman -S niri noctalia xwayland-satellite ly pipewire pipewire-pulse wireplumber networkmanager bluez bluez-utils xdg-desktop-portal-gnome luciole yazi kitty zen-browser neovim git zathura zathura-pdf-poppler awww mpd mpd-mpris mpv
+   sudo pacman -S niri noctalia xwayland-satellite ly pipewire pipewire-pulse wireplumber networkmanager bluez bluez-utils xdg-desktop-portal-gnome luciole yazi kitty zen-browser neovim git zathura zathura-pdf-poppler awww mpd mpd-mpris mpv zsh zsh-syntax-highlighting
    ```
 
    > noctalia supports wallpapers without the need for a dedicated wallpaper daemon, but this uses awww because it supports gifs

@@ -19,6 +19,9 @@ HISTFILE=~/.zsh_history
 SAVEHIST=250
 setopt HIST_IGNORE_DUPS
 
+# vicmd ESCAPE timeout
+KEYTIMEOUT=1
+
 # Home, End binds
 bindkey '\e[1~'   beginning-of-line
 bindkey '\e[H'    beginning-of-line
@@ -95,3 +98,6 @@ function yazi() {
 	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd"
 	command rm -f -- "$tmp"
 }
+
+
+source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
