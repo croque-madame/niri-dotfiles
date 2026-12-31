@@ -31,6 +31,7 @@ bindkey '\eOF'    end-of-line
 
 # aliases
 alias mirrors='rate-mirrors arch | sudo tee /etc/pacman.d/mirrorlist;rate-mirrors cachyos | sudo tee /etc/pacman.d/cachyos-mirrorlist;'
+alias y='yazi'
 alias nv='nvim'
 
 ## git aliases
@@ -87,7 +88,7 @@ alias nmlist="nmcli connection show"
 # yazi stuff
 EDITOR='nvim'
 
-function y() {
+function yazi() {
 	local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
 	command yazi "$@" --cwd-file="$tmp"
 	IFS= read -r -d '' cwd < "$tmp"
