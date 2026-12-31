@@ -22,6 +22,11 @@ export MANPAGER="less -R --use-color -Dd+r -Du+b" # coloured man pages
 
 fastfetch --disable-linewrap
 
+# load modules
+zmodload zsh/complist
+autoload -Uz compinit && compinit -d "$XDG_CACHE_HOME/zsh/zcompdump-$ZSH_VERSION"
+autoload -U colors && colors
+
 # powerlevel10k stuff
 if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
@@ -40,17 +45,24 @@ HISTFILE="$XDG_STATE_HOME"/zsh/history
 zstyle ':completion:*' cache-path "$XDG_CACHE_HOME"/zsh/zcompcache
 zstyle :compinstall filename "$XDG_CONFIG_HOME/zsh/.zshrc"
 
-# load modules
-zmodload zsh/complist
-autoload -Uz compinit 
-compinit -d "$XDG_CACHE_HOME/zsh/zcompdump-$ZSH_VERSION"
-autoload -U colors && colors
+# cmp opts
+bindkey '^[[Z' reverse-menu-complete
+zstyle ':completion:*' menu select # tab opens cmp menu
+zstyle ':completion:*' special-dirs true # force . and .. to show in cmp menu
+_comp_options+=(globdots)
+zstyle ':completion:*' list-colors ${(s.:.)LS_COLORS} ma=0\;33 # colorize cmp menu
+# setopt auto_menu menu_complete # autocmp first menu match
+
+# general opts
+setopt autocd # type a dir to cd
 
 # vicmd ESCAPE timeout
 KEYTIMEOUT=1
 
 # source aliases
 source "$ZDOTDIR/aliases"
+
+source <(fzf --zsh) # allow for fzf history widget
 
 # Home, End binds
 bindkey '\e[1~'   beginning-of-line
@@ -61,6 +73,27 @@ bindkey '\e[3~'   delete-char
 bindkey '\e[4~'   end-of-line
 bindkey '\e[F'    end-of-line
 bindkey '\eOF'    end-of-line
+
+# jump around binds
+bindkey "" clear-screen
+bindkey "" beginning-of-line
+bindkey "" end-of-line
+bindkey "" backward-word
+bindkey "" forward-word
+bindkey "" backward-kill-word
+bindkey '' fzf-history-widget
+
+## set insert mode cursor
+function zle-keymap-select {
+  [[ $KEYMAP == vicmd ]] && print -rn -- $'\e[2 q' || print -rn -- $'\e[6 q'
+}
+zle -N zle-keymap-select
+
+function zle-line-init {
+  print -rn -- $'\e[6 q'
+}
+zle -N zle-line-init
+
 
 # source plugins
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
