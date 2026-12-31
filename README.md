@@ -61,8 +61,8 @@
 
    ```
    chsh -s /bin/zsh
-   ln -s ~/.config/zshrc ~/.zshrc
    ln -s ~/.config/p10k/p10k.zsh ~/.p10k.zsh
+   echo '#!/bin/sh \n\nexport ZDOTDIR="$HOME/.config/zsh"' | sudo tee /etc/zsh/zshenv > /dev/null
    ```
 
 6. Install AUR packages with paru
