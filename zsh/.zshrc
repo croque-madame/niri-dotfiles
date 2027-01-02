@@ -52,6 +52,7 @@ zstyle ':completion:*' special-dirs true # force . and .. to show in cmp menu
 _comp_options+=(globdots)
 zstyle ':completion:*' list-colors ${(s.:.)LS_COLORS} ma=0\;33 # colorize cmp menu
 # setopt auto_menu menu_complete # autocmp first menu match
+zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}' # case insensitive matching
 
 # general opts
 setopt autocd # type a dir to cd
