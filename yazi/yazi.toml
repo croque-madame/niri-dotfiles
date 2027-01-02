@@ -31,6 +31,7 @@ archive = [
 prepend_rules = [
     { mime = "video/*", use = "play" },
     { mime = "text/*", use = "txt_edit" },
+    { mime = "application/octet-stream", use = "txt_edit" },
     { mime = "inode/empty", use = "txt_edit" },
     { mime = "image/*", use = [
         "img_view",
